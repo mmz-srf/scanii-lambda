@@ -33,7 +33,7 @@ Parameters:
   actionDeleteObjectOnFinding:
     Description: Should S3 objects be DELETED once a finding is identified?
     Type: String
-    Default: false
+    Default: 'false'
     AllowedValues:
       - true
       - false
