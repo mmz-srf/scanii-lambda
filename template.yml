@@ -26,7 +26,7 @@ Parameters:
   actionTagObject:
     Description: Should custom tags be added to S3 objects after processing?
     Type: String
-    Default: true
+    Default: 'true'
     AllowedValues:
       - true
       - false
