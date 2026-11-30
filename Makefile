@@ -11,7 +11,7 @@ package:
 npm-install:
 	npm install .
 
-test:
+test: npm-install
 	npm test
 
 clean:
